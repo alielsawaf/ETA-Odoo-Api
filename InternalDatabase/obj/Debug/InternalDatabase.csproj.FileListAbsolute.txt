@@ -1,0 +1,401 @@
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.dll.config
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.nativelibrary.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.AssemblyReference.cache
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CoreCompileInputs.cache
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CopyComplete
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.core.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.nativelibrary.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.AssemblyReference.cache
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CoreCompileInputs.cache
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\InternalDatabase\obj\Debug\Internal.31BF74AE.Up2Date
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.pdb
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.core.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.nativelibrary.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.ComponentModel.Annotations.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.pdb
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CoreCompileInputs.cache
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CopyComplete
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.dll
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.pdb
+D:\business\syzasoft\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.AssemblyReference.cache
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\InternalDatabase.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.core.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.nativelibrary.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.ComponentModel.Annotations.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Options.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.Identity.Client.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\Newtonsoft.Json.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Buffers.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Collections.Immutable.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Memory.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Numerics.Vectors.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CoreCompileInputs.cache
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.CopyComplete
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\InternalDatabase\obj\Debug\InternalDatabase.csproj.AssemblyReference.cache

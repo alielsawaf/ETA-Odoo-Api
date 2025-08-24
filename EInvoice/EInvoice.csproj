@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B9D1BB2C-4387-45B6-9696-954C92C864D7}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EInvoice</RootNamespace>
+    <AssemblyName>EInvoice</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <GenerateSerializationAssemblies>Auto</GenerateSerializationAssemblies>
+    <DocumentationFile>
+    </DocumentationFile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EPPlus, Version=6.0.5.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.6.0.5\lib\net462\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.Interfaces, Version=6.0.0.0, Culture=neutral, PublicKeyToken=a694d7f3b0907a61, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.Interfaces.6.0.0\lib\net452\EPPlus.Interfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.System.Drawing, Version=6.0.0.0, Culture=neutral, PublicKeyToken=2308d35469c9bac0, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.System.Drawing.6.0.0\lib\net452\EPPlus.System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="Green">
+      <HintPath>..\..\..\ArabicControlGraphic\Green\Green\bin\Debug\Green.dll</HintPath>
+    </Reference>
+    <Reference Include="License.Core">
+      <HintPath>..\..\Generate License Key\Generate License Key\bin\Debug\License.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=1.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.1.4.1\lib\net46\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.2-beta1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="RestSharp, Version=106.15.0.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.106.15.0\lib\net452\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Threading.Tasks" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\Basic\frmBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmBranch.Designer.cs">
+      <DependentUpon>frmBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmChangePassword.Designer.cs">
+      <DependentUpon>frmChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmCreateCodeItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmCreateCodeItem.designer.cs">
+      <DependentUpon>frmCreateCodeItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmSearchMyEGSCodeUsageRequests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmSearchMyEGSCodeUsageRequests.Designer.cs">
+      <DependentUpon>frmSearchMyEGSCodeUsageRequests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmSendSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmSendSetting.Designer.cs">
+      <DependentUpon>frmSendSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmUser.Designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmCustomer.Designer.cs">
+      <DependentUpon>frmCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmOpenFileDocument.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmOpenFileDocument.Designer.cs">
+      <DependentUpon>frmOpenFileDocument.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmProduct.Designer.cs">
+      <DependentUpon>frmProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\frmRequestDocumentPackage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmRequestDocumentPackage.Designer.cs">
+      <DependentUpon>frmRequestDocumentPackage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Basic\UserAccount.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\UserAccount.Designer.cs">
+      <DependentUpon>UserAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmMainEInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmMainEInvoice.Designer.cs">
+      <DependentUpon>frmMainEInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmStatistics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmStatistics.Designer.cs">
+      <DependentUpon>frmStatistics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmCreateInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmCreateInvoice.Designer.cs">
+      <DependentUpon>frmCreateInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmSandReturnFromERP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmSandReturnFromERP.Designer.cs">
+      <DependentUpon>frmSandReturnFromERP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmSandInvoiceFromERP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmSandInvoiceFromERP.Designer.cs">
+      <DependentUpon>frmSandInvoiceFromERP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ShowInvoice\frmSearchDocuments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ShowInvoice\frmSearchDocuments.Designer.cs">
+      <DependentUpon>frmSearchDocuments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ShowInvoice\frmGetRecentDocuments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ShowInvoice\frmGetRecentDocuments.Designer.cs">
+      <DependentUpon>frmGetRecentDocuments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ShowInvoice\frmPostedInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ShowInvoice\frmPostedInvoice.Designer.cs">
+      <DependentUpon>frmPostedInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SDK\DocumentExportCreditDebitManage.cs" />
+    <Compile Include="SDK\DocumentCreditDebitManage.cs" />
+    <Compile Include="SDK\DocumentExportManager.cs" />
+    <Compile Include="SDK\DocumentManager.cs" />
+    <Compile Include="SDK\IDocumentManager.cs" />
+    <Compile Include="SDK\Models\RegularDocuments\DocumentCreditDebit.cs" />
+    <Compile Include="SDK\Models\ExportDocuments\DocumentExport.cs" />
+    <Compile Include="SDK\Models\ExportDocuments\DocumentExportCreditDebit.cs" />
+    <Compile Include="SDK\Models\Request\ReqSearchMyEGSCodeUsageRequests.cs" />
+    <Compile Include="SDK\Models\Request\RequestDocumentPackageModel.cs" />
+    <Compile Include="SDK\Models\Request\GetRecentDocuments.cs" />
+    <Compile Include="SDK\Models\Request\SearchDocumentsModel.cs" />
+    <Compile Include="SDK\Models\Response\DocumentXML.cs" />
+    <Compile Include="SDK\Models\Response\GetCodeDetailsByItemCode.cs" />
+    <Compile Include="SDK\Models\Response\RespCreateEGS.cs" />
+    <Compile Include="SDK\Models\Response\DeclineCancel.cs" />
+    <Compile Include="SDK\Models\Response\ResponseGetPackageRequestsModel.cs" />
+    <Compile Include="SDK\Models\Response\FileDownloaded.cs" />
+    <Compile Include="SDK\Models\Response\GetRecentDocumentsModel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Forms\SandInvoice\frmSandFromExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SandInvoice\frmSandFromExcel.Designer.cs">
+      <DependentUpon>frmSandFromExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SDK\API.cs" />
+    <Compile Include="SDK\Models\RegularDocuments\DocumentClass.cs" />
+    <Compile Include="SDK\Models\Request\ListItems.cs" />
+    <Compile Include="SDK\Models\Response\AccessTokenResposnse.cs" />
+    <Compile Include="SDK\Models\Response\DocumentSummary.cs" />
+    <Compile Include="SDK\Models\Response\GetDocumentModel.cs" />
+    <Compile Include="SDK\Models\Response\GetSubmission.cs" />
+    <Compile Include="SDK\Models\Response\SearchPublishedCodes.cs" />
+    <Compile Include="SDK\Models\Response\ResponseAfterSend.cs" />
+    <Compile Include="Forms\Basic\frmSearchPublishedCodes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Basic\frmSearchPublishedCodes.Designer.cs">
+      <DependentUpon>frmSearchPublishedCodes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Services\ApiServices.cs" />
+    <Compile Include="Services\BackgroundWorkerAutoSend.cs" />
+    <Compile Include="Services\BackgroundWorkerStatusDocuments.cs" />
+    <Compile Include="Services\OrderServices.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ExternalDatabase\ExternalDatabase.csproj">
+      <Project>{cc7d4077-0e02-4431-952e-58da505905e6}</Project>
+      <Name>ExternalDatabase</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Global\Global.csproj">
+      <Project>{49650135-33f6-48ba-988c-a04761370a2c}</Project>
+      <Name>Global</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\InternalDatabase\InternalDatabase.csproj">
+      <Project>{da9a59d1-4cf3-4994-950e-e4d712553884}</Project>
+      <Name>InternalDatabase</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\Basic\frmBranch.resx">
+      <DependentUpon>frmBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmChangePassword.resx">
+      <DependentUpon>frmChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmCreateCodeItem.resx">
+      <DependentUpon>frmCreateCodeItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmSearchMyEGSCodeUsageRequests.resx">
+      <DependentUpon>frmSearchMyEGSCodeUsageRequests.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmSendSetting.resx">
+      <DependentUpon>frmSendSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmCustomer.resx">
+      <DependentUpon>frmCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmOpenFileDocument.resx">
+      <DependentUpon>frmOpenFileDocument.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmProduct.resx">
+      <DependentUpon>frmProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmRequestDocumentPackage.resx">
+      <DependentUpon>frmRequestDocumentPackage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\UserAccount.resx">
+      <DependentUpon>UserAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmMainEInvoice.resx">
+      <DependentUpon>frmMainEInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmStatistics.resx">
+      <DependentUpon>frmStatistics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SandInvoice\frmCreateInvoice.resx">
+      <DependentUpon>frmCreateInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SandInvoice\frmSandReturnFromERP.resx">
+      <DependentUpon>frmSandReturnFromERP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SandInvoice\frmSandInvoiceFromERP.resx">
+      <DependentUpon>frmSandInvoiceFromERP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SandInvoice\frmSandFromExcel.resx">
+      <DependentUpon>frmSandFromExcel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Basic\frmSearchPublishedCodes.resx">
+      <DependentUpon>frmSearchPublishedCodes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ShowInvoice\frmSearchDocuments.resx">
+      <DependentUpon>frmSearchDocuments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ShowInvoice\frmGetRecentDocuments.resx">
+      <DependentUpon>frmGetRecentDocuments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ShowInvoice\frmPostedInvoice.resx">
+      <DependentUpon>frmPostedInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

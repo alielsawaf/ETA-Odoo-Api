@@ -1,0 +1,439 @@
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.AssemblyReference.cache
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmBranch.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmChangePassword.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCreateCodeItem.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmUser.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCustomer.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmOpenFileDocument.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmProduct.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\E_Invoice_System.Forms.frmRequestDocumentPackage.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.UserAccount.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmMainEInvoice.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmStatistics.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmCreateInvoice.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandReturnFromERP.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandInvoiceFromERP.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmSandFromExcel.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchPublishedCodes.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmGetRecentDocuments.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmPostedInvoice.resources
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.GenerateResource.cache
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CoreCompileInputs.cache
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll.config
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Global.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.dll
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll.config
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Global.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Global.dll.config
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.dll.config
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.pdb
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.xml
+C:\Users\Sherif Sobhy\Desktop\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CopyComplete
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll.config
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.Interfaces.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.System.Drawing.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Global.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Green.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\MySql.Data.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\QRCoder.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\SQLitePCLRaw.core.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll.config
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Global.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Green.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.xml
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.AssemblyReference.cache
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmBranch.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmChangePassword.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCreateCodeItem.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchMyEGSCodeUsageRequests.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSendSetting.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmUser.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCustomer.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmOpenFileDocument.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmProduct.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\E_Invoice_System.Forms.frmRequestDocumentPackage.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.UserAccount.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmMainEInvoice.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmStatistics.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmCreateInvoice.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandReturnFromERP.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandInvoiceFromERP.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmSandFromExcel.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchPublishedCodes.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmSearchDocuments.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmGetRecentDocuments.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmPostedInvoice.resources
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.GenerateResource.cache
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CoreCompileInputs.cache
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.dll
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.pdb
+D:\Projects\Egyptian Tax Authority Project\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.Up2Date
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll.config
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.pdb
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.Interfaces.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.System.Drawing.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Global.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\MySql.Data.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\QRCoder.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.ComponentModel.Annotations.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\SQLitePCLRaw.core.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.pdb
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll.config
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Global.pdb
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.pdb
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.pdb
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.xml
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.AssemblyReference.cache
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmBranch.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmChangePassword.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCreateCodeItem.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchMyEGSCodeUsageRequests.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSendSetting.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmUser.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCustomer.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmOpenFileDocument.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmProduct.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\E_Invoice_System.Forms.frmRequestDocumentPackage.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.UserAccount.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmMainEInvoice.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmStatistics.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmCreateInvoice.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandReturnFromERP.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandInvoiceFromERP.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmSandFromExcel.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchPublishedCodes.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmSearchDocuments.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmGetRecentDocuments.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmPostedInvoice.resources
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.GenerateResource.cache
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CoreCompileInputs.cache
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CopyComplete
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.dll
+D:\business\syzasoft\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x86\native\e_sqlite3.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-x64\native\e_sqlite3.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\runtimes\win-arm\native\e_sqlite3.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll.config
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EInvoice.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.Interfaces.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.System.Drawing.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Global.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\MySql.Data.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\QRCoder.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.ComponentModel.Annotations.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\SQLitePCLRaw.core.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\ExternalDatabase.dll.config
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Global.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\InternalDatabase.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\EPPlus.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\License.Core.pdb
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Newtonsoft.Json.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\RestSharp.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Pkcs11Interop.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\crypto.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Sqlite.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Collections.Immutable.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Options.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.DotNet.PlatformAbstractions.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.DependencyModel.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Memory.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Numerics.Vectors.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\bin\Debug\System.Buffers.xml
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.AssemblyReference.cache
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmBranch.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmChangePassword.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCreateCodeItem.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchMyEGSCodeUsageRequests.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSendSetting.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmUser.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmCustomer.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmOpenFileDocument.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmProduct.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\E_Invoice_System.Forms.frmRequestDocumentPackage.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.UserAccount.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmMainEInvoice.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.frmStatistics.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmCreateInvoice.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandReturnFromERP.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.SandInvoice.frmSandInvoiceFromERP.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.SandInvoice.frmSandFromExcel.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.Basic.frmSearchPublishedCodes.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmSearchDocuments.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmGetRecentDocuments.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.Forms.ShowInvoice.frmPostedInvoice.resources
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.GenerateResource.cache
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CoreCompileInputs.cache
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.csproj.CopyComplete
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.dll
+D:\business\High Tech\Projects\Egyptian Tax Authority\EInvoice\obj\Debug\EInvoice.pdb

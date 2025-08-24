@@ -1,0 +1,121 @@
+{
+  "documents": [
+    {
+      "issuer": {
+        "address": {
+          "branchID": "0",
+          "country": "EG",
+          "governate": "القاهرة",
+          "regionCity": ".",
+          "street": "-",
+          "buildingNumber": "0",
+          "postalCode": "",
+          "floor": "",
+          "room": "",
+          "landmark": "",
+          "additionalInformation": ""
+        },
+        "type": "B",
+        "id": "494056649",
+        "name": "الاسد للاعلاف والتفريخ"
+      },
+      "receiver": {
+        "address": {
+          "country": "EG",
+          "governate": "Cairo",
+          "regionCity": "Dokki",
+          "street": ".",
+          "buildingNumber": "0",
+          "postalCode": "",
+          "floor": "",
+          "room": "",
+          "landmark": "",
+          "additionalInformation": ""
+        },
+        "type": "P",
+        "id": "",
+        "name": "عميل افتراضي"
+      },
+      "documentType": "I",
+      "documentTypeVersion": "0.9",
+      "dateTimeIssued": "2024-10-28T07:42:48Z",
+      "taxpayerActivityCode": "1079",
+      "internalID": "15",
+      "purchaseOrderReference": "",
+      "purchaseOrderDescription": "",
+      "salesOrderReference": "",
+      "salesOrderDescription": "",
+      "proformaInvoiceNumber": "",
+      "payment": {
+        "bankName": "",
+        "bankAddress": "",
+        "bankAccountNo": "",
+        "bankAccountIBAN": "",
+        "swiftCode": "",
+        "terms": ""
+      },
+      "delivery": {
+        "approach": "",
+        "packaging": "",
+        "dateValidity": "",
+        "exportPort": "",
+        "countryOfOrigin": "EG",
+        "grossWeight": 0.0,
+        "netWeight": 0.0,
+        "terms": ""
+      },
+      "invoiceLines": [
+        {
+          "description": "جبنه بيضه",
+          "itemType": "EGS",
+          "itemCode": "EG-100000053-10015",
+          "internalCode": "1",
+          "salesTotal": 50.0,
+          "total": 57.0,
+          "unitType": "EA",
+          "quantity": 1.0,
+          "unitValue": {
+            "currencySold": "EGP",
+            "amountEGP": 50.0,
+            "amountSold": 0.0,
+            "currencyExchangeRate": 0.0
+          },
+          "valueDifference": 0.0,
+          "totalTaxableFees": 0.0,
+          "netTotal": 50.0,
+          "itemsDiscount": 0.0,
+          "discount": {
+            "rate": 0.0,
+            "amount": 0.0
+          },
+          "taxableItems": [
+            {
+              "taxType": "T1",
+              "amount": 7.0,
+              "subType": "V009",
+              "rate": 14.0
+            }
+          ]
+        }
+      ],
+      "totalDiscountAmount": 0.0,
+      "totalSalesAmount": 50.0,
+      "netAmount": 50.0,
+      "taxTotals": [
+        {
+          "taxType": "T1",
+          "amount": 7.0
+        }
+      ],
+      "totalAmount": 57.0,
+      "extraDiscountAmount": 0.0,
+      "totalItemsDiscountAmount": 0.0,
+      "signatures": [
+        {
+          "signatureType": "I",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

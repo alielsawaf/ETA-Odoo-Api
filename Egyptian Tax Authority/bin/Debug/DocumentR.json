@@ -1,0 +1,106 @@
+[
+  {
+    "references": [
+      ""
+    ],
+    "issuer": {
+      "address": {
+        "branchID": "0",
+        "country": "EG",
+        "governate": "القاهرة",
+        "regionCity": "المدينة",
+        "street": "الشارع",
+        "buildingNumber": "0",
+        "postalCode": "0",
+        "floor": "0",
+        "room": "0",
+        "landmark": "0",
+        "additionalInformation": "العنوان"
+      },
+      "type": "B",
+      "id": "494056649",
+      "name": "الاسد للاعلاف والتفريخ"
+    },
+    "receiver": {
+      "address": {
+        "country": "EG",
+        "governate": "Cairo",
+        "regionCity": "Cairo",
+        "street": "Street",
+        "buildingNumber": "11",
+        "postalCode": "",
+        "floor": "",
+        "room": "",
+        "landmark": "",
+        "additionalInformation": ""
+      },
+      "type": "P",
+      "id": "",
+      "name": "عميل نقدي"
+    },
+    "documentType": "EI",
+    "documentTypeVersion": "0.9",
+    "dateTimeIssued": "2023-07-21T05:38:07Z",
+    "taxpayerActivityCode": "1079",
+    "internalID": "Rece-5",
+    "purchaseOrderReference": "",
+    "purchaseOrderDescription": "",
+    "salesOrderReference": "",
+    "salesOrderDescription": "",
+    "proformaInvoiceNumber": "v3.6.0",
+    "payment": {},
+    "delivery": {},
+    "invoiceLines": [
+      {
+        "description": "جبنه بيضه",
+        "itemType": "EGS",
+        "itemCode": "EG-100000053-10015",
+        "internalCode": "1",
+        "salesTotal": 11.0,
+        "total": 12.54,
+        "unitType": "EA",
+        "quantity": 1.0,
+        "unitValue": {
+          "currencySold": "EGP",
+          "amountEGP": 11.0,
+          "amountSold": 0.0,
+          "currencyExchangeRate": 0.0
+        },
+        "valueDifference": 0.0,
+        "totalTaxableFees": 0.0,
+        "netTotal": 11.0,
+        "itemsDiscount": 0.0,
+        "discount": {
+          "rate": 0.0,
+          "amount": 0.0
+        },
+        "taxableItems": [
+          {
+            "taxType": "T1",
+            "amount": 1.54,
+            "subType": "V009",
+            "rate": 14.0
+          }
+        ]
+      }
+    ],
+    "totalDiscountAmount": 0.0,
+    "totalSalesAmount": 11.0,
+    "netAmount": 11.0,
+    "taxTotals": [
+      {
+        "taxType": "T1",
+        "amount": 1.54
+      }
+    ],
+    "totalAmount": 12.54,
+    "extraDiscountAmount": 0.0,
+    "totalItemsDiscountAmount": 0.0,
+    "signatures": [
+      {
+        "signatureType": "I",
+        "value": ""
+      }
+    ]
+  }
+]

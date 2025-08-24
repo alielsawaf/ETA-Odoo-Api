@@ -1,0 +1,99 @@
+{
+  "receipts": [
+    {
+      "header": {
+        "dateTimeIssued": "2024-10-28T07:43:38Z",
+        "receiptNumber": "15",
+        "uuid": "dc61874125314339c59399b432f9763b17c329b9d5399da7cf873743b9f6dfc6",
+        "previousUUID": "",
+        "referenceOldUUID": "",
+        "currency": "EGP",
+        "exchangeRate": 0.0,
+        "sOrderNameCode": "",
+        "orderdeliveryMode": "",
+        "grossWeight": 0.0,
+        "netWeight": 0.0
+      },
+      "documentType": {
+        "receiptType": "I",
+        "typeVersion": "1.2"
+      },
+      "seller": {
+        "rin": "494056649",
+        "companyTradeName": "الاسد للاعلاف والتفريخ",
+        "branchCode": "0",
+        "branchAddress": {
+          "country": "EG",
+          "governate": "القاهرة",
+          "regionCity": ".",
+          "street": "الشارع",
+          "buildingNumber": "0",
+          "postalCode": "0",
+          "floor": "0",
+          "room": "0",
+          "landmark": "0",
+          "additionalInformation": "E"
+        },
+        "deviceSerialNumber": "BRK22R1",
+        "syndicateLicenseNumber": "",
+        "activityCode": "1079"
+      },
+      "buyer": {
+        "type": "P",
+        "id": "",
+        "name": "عميل افتراضي",
+        "mobileNumber": "",
+        "paymentNumber": ""
+      },
+      "itemData": [
+        {
+          "internalCode": "1",
+          "description": "جبنه بيضه",
+          "itemType": "EGS",
+          "itemCode": "EG-100000053-10015",
+          "unitType": "EA",
+          "quantity": 1.0,
+          "unitPrice": 50.0,
+          "netSale": 50.0,
+          "totalSale": 50.0,
+          "total": 57.0,
+          "commercialDiscountData": [],
+          "itemDiscountData": [],
+          "valueDifference": 0.0,
+          "taxableItems": [
+            {
+              "taxType": "T1",
+              "amount": 7.0,
+              "subType": "V009",
+              "rate": 14.0
+            }
+          ]
+        }
+      ],
+      "totalSales": 50.0,
+      "totalCommercialDiscount": 0.0,
+      "totalItemsDiscount": 0.0,
+      "extraReceiptDiscountData": [],
+      "netAmount": 50.0,
+      "feesAmount": 0.0,
+      "totalAmount": 57.0,
+      "taxTotals": [
+        {
+          "taxType": "T1",
+          "amount": 7.0
+        }
+      ],
+      "paymentMethod": "C",
+      "adjustment": 0.0,
+      "contractor": {
+        "name": "v3.6.9",
+        "amount": 0.0,
+        "rate": 0.0
+      },
+      "beneficiary": {
+        "amount": 0.0,
+        "rate": 0.0
+      }
+    }
+  ]
+}
